@@ -353,7 +353,7 @@ void runScheduler()
             running = dequeue(&readyQueue); // gives EMPTY if queue is empty
         }
 
-        data *p = search(running); // NULL when CPU is idle
+        data *p = search(running); 
         if (p != NULL)
         {
             p->status = "RUNNING";
@@ -431,7 +431,7 @@ void freeMemory()
 {
     for (int i = 0; i < processCount; i++)
     {
-        free(search(pidList[i])); // free(NULL) does nothing
+        free(search(pidList[i])); 
     }
 }
 
